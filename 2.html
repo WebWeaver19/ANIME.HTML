@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Watch</title>
+    <style>
+        
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .comment-section {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 10px;
+            background-color: #222; 
+            color: white; 
+        }
+
+        .comment-section h3 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .comment-section p {
+            margin: 0;
+        }
+
+        
+        .comment-left {
+            text-align: left;
+        }
+
+        .comment-right {
+            text-align: right;
+        }
+    </style>
+ </head>
+<body bgcolor="black">
+
+   <marquee behavior="scroll" direction="up">
+    <h1 style="color: rgb(120, 120, 241);" align="center"> <u> <font size="300">AniStudio</font> </u> </h1>
+   </marquee>
+
+   <div class="navbar">
+    <h1 align="center"> <a href="Anime (1).html"><button style="font-size: 20px; padding: 15px 30px;">Home</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">2</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">3</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">4</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">5</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">6</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">7</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">8</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">9</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">10</button></a>
+     <a href="2.html">  <button style="font-size: 20px; padding: 15px 30px;">11</button></a>
+     <a href="3.html"><button style="font-size: 20px; padding: 15px 30px;">Anime News</button></a>
+     <a href="contact.html"><button style="font-size: 20px; padding: 15px 30px;">Contact Us</button></a></h1>
+ </div>
+   
+   <h1 style="color: rgb(223, 237, 37);" align="center"><font size="7">One Piece</font></h1>
+   <b style="color: aliceblue;">Gold Roger was known as the "Pirate King," the strongest and most infamous being to have sailed the Grand Line. The capture and execution of Roger by the World Government brought a change throughout the world. His last words before his death revealed the ...+ More
+    AniWatch is the best site to watch One Piece SUB online, or you can even watch One Piece DUB in HD quality. You can also find Toei Animation anime on AniWatch website.</b>
+    <br>
+            <iframe src="https://aniwatch.to/watch/one-piece-100?ep=2142" frameborder="0" width="1500" height="500"></iframe>
+            <hr>
+
+            <h2 style="color: rgb(234, 244, 39);" align="center"><font size="7">Bleach</font></h2>
+            <b style="color: aliceblue;">Ichigo Kurosaki is an ordinary high schooler—until his family is attacked by a Hollow, a corrupt spirit that seeks to devour human souls. It is then that he meets a Soul Reaper named Rukia Kuchiki, who gets injured while protecting Ichigo's family from th...+ More
+                AniWatch is the best site to watch Bleach SUB online, or you can even watch Bleach DUB in HD quality. You can also find Studio Pierrot anime on AniWatch</b>
+                <br>
+                <iframe src="https://aniwatch.to/watch/bleach-806?ep=13793" frameborder="0" width="1500" height="500"></iframe>
+            <hr>
+
+            <h2 style="color: rgb(234, 244, 39);" align="center"><font size="7">Death Note</font></h2>
+            <b style="color: aliceblue;">A shinigami, as a god of death, can kill any person—provided they see their victim's face and write their victim's name in a notebook called a Death Note. One day, Ryuk, bored by the shinigami lifestyle and interested in seeing how a human would use a Dea...+ More
+                AniWatch is the best site to watch Death Note SUB online, or you can even watch Death Note DUB in HD quality. You can also find Madhouse anime on AniWatch website.</b>
+                <br>
+                <iframe src="https://aniwatch.to/watch/death-note-60?ep=1464" frameborder="0" width="1500" height="500"></iframe>
+            <hr>
+            <body>
+      
+                <div class="comment-section">
+                    <h3>Comments</h3>
+                    <div id="comments"></div>
+                    <input type="text" id="comment" placeholder="Add a comment..." onkeydown="checkEnter(event)">
+                    <button onclick="addComment()">Add Comment</button>
+                </div>
+            
+                
+                <script>
+                    
+                    const comments = [];
+            
+                    function addComment() {
+                        const commentInput = document.getElementById("comment");
+                        const commentText = commentInput.value.trim();
+            
+                        if (commentText !== "") {
+                            comments.push(commentText);
+                            commentInput.value = "";
+                            displayComments();
+                        }
+                    }
+            
+                    function displayComments() {
+                        const commentsDiv = document.getElementById("comments");
+                        commentsDiv.innerHTML = "";
+            
+                        comments.forEach((comment, index) => {
+                            const commentElement = document.createElement("div");
+                            const commentClass = index % 2 === 0 ? "comment-left" : "comment-right";
+                            commentElement.classList.add(commentClass);
+                            commentElement.innerHTML = `<p><strong>AnimeLover:</strong> ${comment}</p>`;
+                            commentsDiv.appendChild(commentElement);
+                        });
+                    }
+            
+                    
+                    function checkEnter(event) {
+                        if (event.key === "Enter") {
+                            addComment();
+                        }
+                    }
+                </script>
+            <footer>
+                <a href="Anime (1).html"> <h1 align="center" ><button style="font-size: 20px; padding: 15px 30px;">Back</button></h1></a>
+                <a href="3.html"> <h1 align="center" ><button style="font-size: 20px; padding: 15px 30px;">Next</button></h1></a>
+                </footer>
+
+
+
+
